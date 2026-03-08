@@ -1,0 +1,37 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: etf-push
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://192.168.2.118:13306/fanlab_etf_push?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+    username: root
+    password: 123456
+    
+# 数据源
+mybatis-plus:
+  mapper-locations: classpath:mappers/**/*.xml
+  type-aliases-package: com.fanlab.push.domain.model.entity
+
+# ETF配置
+etf:
+  daily-update:
+    codes: 510300,510500
+
+# 企业微信配置
+wecom:
+  robot:
+    # Webhook URL - 从企业微信群聊机器人设置中获取
+    webhookUrl: "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=5ad5b77a-7cf0-441e-8e57-b85e3a0cd7ce"
+    # 消息频率限制（每分钟限制 20 条）
+    rateLimit: 20
+    # 单条 Markdown 消息最大字节数
+    maxMessageBytes: 4096
+    # HTTP 连接超时（毫秒）
+    connectTimeout: 5000
+    # HTTP 读取超时（毫秒）
+    readTimeout: 10000
+    # 是否启用消息长度验证
+    enableMessageValidation: true

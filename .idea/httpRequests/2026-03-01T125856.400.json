@@ -1,0 +1,6 @@
+{
+  "timestamp": "2026-03-01T04:58:56.429+00:00",
+  "status": 400,
+  "error": "Bad Request",
+  "path": "/test/complete-data"
+}

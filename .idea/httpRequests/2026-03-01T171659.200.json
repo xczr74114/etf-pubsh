@@ -1,0 +1,7 @@
+{
+  "success": false,
+  "message": "Python脚本执行失败，退出码: 1",
+  "successCount": 0,
+  "failCount": 0,
+  "details": "============================================================\nÿ�����ݸ��¹���\nETF�����б�: ['510300', '510500']\n============================================================\nETF��ָ��ӳ��: {'510300': '����300', '510500': '��֤500'}\n\n����ETF: 510300\n------------------------------------------------------------\n  ��Ӧָ��: ����300\n��ȡETF 510300 ��������... (��1�γ���)\n  ��ȡ���������ݣ�����: 2026-02-27\n  ETF���������ѱ���: 510300 - 2026-02-27\n��ȡָ�� ����300 PE����... (��1�γ���)\n  ��ȡ��PE���ݣ�����: 2026-02-27\n  ָ��PE�����ѱ���: ����300 - 2026-02-27\nTraceback (most recent call last):\n  File \"E:\\develop\\IDEA\\Code\\fanlab-etf-push\\etf-push\\src\\main\\python\\fetch_daily_etf_data.py\", line 422, in <module>\n    main()\n  File \"E:\\develop\\IDEA\\Code\\fanlab-etf-push\\etf-push\\src\\main\\python\\fetch_daily_etf_data.py\", line 398, in main\n    print(f\"  \\u2713 {message}\")\nUnicodeEncodeError: 'gbk' codec can't encode character '\\u2713' in position 2: illegal multibyte sequence"
+}

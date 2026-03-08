@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.fanlab.push.domain.repository.mapper.IndexPeHistoryMapper">
+
+    <!-- 结果映射 -->
+    <resultMap id="BaseResultMap" type="com.fanlab.push.domain.model.entity.IndexPeHistory">
+        <id column="id" property="id" jdbcType="BIGINT"/>
+        <result column="index_name" property="indexName" jdbcType="VARCHAR"/>
+        <result column="index_code" property="indexCode" jdbcType="VARCHAR"/>
+        <result column="date" property="date" jdbcType="DATE"/>
+        <result column="equal_weight_static_pe" property="equalWeightStaticPe" jdbcType="DECIMAL"/>
+        <result column="static_pe" property="staticPe" jdbcType="DECIMAL"/>
+        <result column="static_pe_median" property="staticPeMedian" jdbcType="DECIMAL"/>
+        <result column="equal_weight_ttm_pe" property="equalWeightTtmPe" jdbcType="DECIMAL"/>
+        <result column="ttm_pe" property="ttmPe" jdbcType="DECIMAL"/>
+        <result column="ttm_pe_median" property="ttmPeMedian" jdbcType="DECIMAL"/>
+        <result column="created_at" property="createdAt" jdbcType="TIMESTAMP"/>
+        <result column="updated_at" property="updatedAt" jdbcType="TIMESTAMP"/>
+    </resultMap>
+
+    <!-- 基础列 -->
+    <sql id="Base_Column_List">
+        id, index_name, index_code, date, equal_weight_static_pe, static_pe, static_pe_median,
+        equal_weight_ttm_pe, ttm_pe, ttm_pe_median, created_at, updated_at
+    </sql>
+
+</mapper>

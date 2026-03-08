@@ -1,0 +1,7 @@
+{
+  "success": true,
+  "message": "数据更新完成：成功 2，失败 0",
+  "successCount": 2,
+  "failCount": 0,
+  "details": "{\"success\": true, \"message\": \"数据更新完成：成功 2，失败 0\", \"successCount\": 2, \"failCount\": 0, \"details\": \"ETF 510300: ETF 510300 数据更新成功，共 1 条\\nETF 510500: ETF 510500 数据更新成功，共 1 条\"}"
+}

@@ -1,0 +1,185 @@
+POST http://localhost:8080/api/push/trigger
+Content-Length: 0
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-07T004554.200.json
+
+###
+
+POST http://localhost:8080/api/daily-update/trigger
+Content-Length: 0
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-07T004512.200.json
+
+###
+
+POST http://localhost:8080/api/push/trigger
+Content-Length: 0
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-07T004255.200.json
+
+###
+
+POST http://localhost:8080/api/push/trigger
+Content-Length: 0
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-01T212258.200.json
+
+###
+
+POST http://localhost:8080/api/push/trigger
+Content-Length: 0
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-01T181719.200.json
+
+###
+
+POST http://localhost:8080/api/push/trigger
+Content-Length: 0
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-01T181627.200.json
+
+###
+
+POST http://localhost:8080/api/daily-update/trigger
+Content-Length: 0
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-01T174556.200.json
+
+###
+
+POST http://localhost:8080/api/daily-update/trigger
+Content-Length: 0
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-01T173552.200.json
+
+###
+
+POST http://localhost:8080/api/daily-update/trigger
+Content-Length: 0
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-01T173219.200.json
+
+###
+
+POST http://localhost:8080/api/daily-update/trigger
+Content-Length: 0
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-01T173016.200.json
+
+###
+
+POST http://localhost:8080/api/daily-update/trigger
+Content-Length: 0
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-01T172603.200.json
+
+###
+
+POST http://localhost:8080/api/daily-update/trigger
+Content-Length: 0
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-01T172437.200.json
+
+###
+
+POST http://localhost:8080/api/daily-update/trigger
+Content-Length: 0
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-01T171841.200.json
+
+###
+
+POST http://localhost:8080/api/daily-update/trigger
+Content-Length: 0
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-01T171659.200.json
+
+###
+
+GET http://localhost:8080/test/complete-data?code=510500
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-01T130113.200.txt
+
+###
+
+GET http://localhost:8080/test/complete-data?code=510300
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-01T130058.200.txt
+
+###
+
+GET http://localhost:8080/test/complete-data?code=510300
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-01T125935.200.txt
+
+###
+
+GET http://localhost:8080/test/complete-data
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-01T125905.400.json
+
+###
+
+GET http://localhost:8080/test/complete-data
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-01T125856.400.json
+
+###
+
